@@ -2,9 +2,9 @@
 
 Unfortunately Lejos does not support maven. Hence these projects are not maven build. You need to load the following jar s to your classpath.
 
-pccomm.jar (Lejos)
-bluecove-2.1.1-SNAPSHOT.jar (for 64Bit-Bluetooth support exactly that version is needed)
-commons-io-2.6.jar (Apache)
-ormlite-core-4.48.jar
-ormlite-jdbc-4.48.jar
-mysql-connector-java.5.1.46.jar
+* pccomm.jar (Lejos)
+* bluecove-2.1.1-SNAPSHOT.jar (for 64Bit-Bluetooth support exactly that version is needed)
+* commons-io-2.6.jar (Apache)
+* ormlite-core-4.48.jar
+* ormlite-jdbc-4.48.jar
+* mysql-connector-java.5.1.46.jar
