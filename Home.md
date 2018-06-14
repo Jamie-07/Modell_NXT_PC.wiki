@@ -1,6 +1,6 @@
 # Short explanation
 
-Unfortunately Lejos does not support maven. Hence these projects are not maven build. You need to load the following jar s to your classpath.
+This program is a updated version of the Bluetooth communication example from Lejos. Unfortunately Lejos does not support maven. Hence these projects are not maven build. You need to load the following jar s to your classpath.
 
 * pccomm.jar (Lejos)
 * bluecove-2.1.1-SNAPSHOT.jar (for 64Bit-Bluetooth support exactly that version is needed)
